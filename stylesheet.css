@@ -421,7 +421,7 @@ html[data-lang="zh"] body {
 
 /* ── Papers ───────────────────────────────────── */
 .papers { display: flex; flex-direction: column; }
-.papers.collapsed .paper:nth-child(n+7) { display: none; }
+.papers.collapsed .paper:nth-child(n+8) { display: none; }
 
 .show-more {
   display: inline-flex;
